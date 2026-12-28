@@ -1,0 +1,17 @@
+{
+  "name": "beckn-onix-nodejs-go-shared-library",
+  "version": "0.1.0",
+  "private": true,
+  "main": "index.js",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "sh build.sh",
+    "test": "node --test test.js",
+    "examples": "node examples/run.js",
+    "bundle": "sh bundle.sh"
+  },
+  "description": "Node.js bindings for six Beckn ONIX Go plugins via Node-API and a shared library"
+}

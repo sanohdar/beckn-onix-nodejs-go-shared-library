@@ -1,0 +1,12 @@
+{
+  "context": {
+    "city": "std:011", "country": "IND", "domain": "ONDC:RET10",
+    "core_version": "1.2.5", "action": "select",
+    "bap_id": "buyer.test", "bap_uri": "https://buyer.test",
+    "bpp_id": "seller.test", "bpp_uri": "https://seller.test",
+    "transaction_id": "ac57c244-ac6a-4231-b2a4-150d63a00562",
+    "message_id": "52d6d18e-4507-4342-b3b0-3336865512fc",
+    "timestamp": "2026-12-01T10:00:00.000Z", "ttl": "PT30S"
+  },
+  "message": {"order":{"provider":{"id":"P1"},"items":[{"id":"I1","quantity":{"count":1},"location_id":"L1"}]}}
+}
